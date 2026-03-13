@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cronlens"
+version = "0.1.0"
+description = "Build, explain, validate, and lint cron expressions"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cronlens = "cronlens.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cronlens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
